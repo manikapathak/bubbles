@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import "./App.css"; // this will hold custom CSS for goo filter etc.
+import "./App.css"; 
 import Navbar from "./components/Navbar";
 
 function App() {
@@ -33,13 +33,10 @@ function App() {
 
   return (
     <div className="w-screen h-screen overflow-hidden relative">
-      {/* <Navbar/><Navbar/> */}
+      <Navbar/><Navbar/>
       <div className="text-container absolute inset-0 flex justify-center items-center text-white text-[96px] z-10">
-        <div className="flex flex-col items-center w-fit h-auto">
-          <img src="src/assets/logo.png" alt="Logo" className="h-80 w-auto object-contain pb-2" />
-          <h1 className="text-4xl leading-none opacity-75 font-gruppo pt-0.5">BUILDING EXPERIENCES</h1>
+        <h1 className="text-4xl leading-none opacity-75 font-gruppo pt-0.5">BUBBLES</h1>
       </div>
-    </div>
 
       <svg className="fixed w-0 h-0">
         <defs>
